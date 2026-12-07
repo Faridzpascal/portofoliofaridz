@@ -1,0 +1,53 @@
+:root {
+  /* Core Brand Palette */
+  --bg-primary: #101d38;
+  --bg-secondary: #172746;
+  --bg-elevated: #1b2e52;
+  --accent-primary: #2457a7;
+  --accent-highlight: #438bfa;
+
+  /* Text Palette */
+  --text-primary: #f5f7fc;
+  --text-secondary: #aab8d0;
+  --text-muted: #7f91b2;
+
+  /* Surfaces & Borders */
+  --surface-glass: rgba(23, 39, 70, 0.56);
+  --surface-glass-strong: rgba(16, 29, 56, 0.78);
+  --border-subtle: rgba(170, 184, 208, 0.14);
+  --border-accent: rgba(67, 139, 250, 0.36);
+
+  /* Gradients */
+  --gradient-accent: linear-gradient(135deg, #438bfa 0%, #2457a7 100%);
+  --gradient-text: linear-gradient(135deg, #f5f7fc 20%, #a5c7ff 65%, #438bfa 100%);
+  --gradient-card: linear-gradient(
+    160deg,
+    rgba(28, 48, 86, 0.72) 0%,
+    rgba(16, 29, 56, 0.88) 100%
+  );
+  --gradient-card-athletic: linear-gradient(
+    160deg,
+    rgba(23, 39, 70, 0.78) 0%,
+    rgba(14, 25, 48, 0.94) 100%
+  );
+
+  /* Shadows & Glows */
+  --shadow-soft: 0 18px 45px rgba(4, 10, 24, 0.36);
+  --shadow-card: 0 12px 32px rgba(5, 11, 26, 0.32);
+  --glow-blue: 0 0 36px rgba(67, 139, 250, 0.24);
+  --glow-button: 0 10px 28px rgba(67, 139, 250, 0.32);
+
+  /* Layout & Radii */
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.28s var(--ease-out);
+  --transition-slow: 0.65s var(--ease-out);
+}
