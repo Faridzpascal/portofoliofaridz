@@ -185,6 +185,8 @@ export const ACADEMIC_PORTFOLIO = {
       category: 'Mata Kuliah Kewarganegaraan • Infografis',
       image: '/images/academic-infografis-kewarganegaraan.jpg',
       imageFit: 'contain',
+      url: 'https://drive.google.com/file/d/1Pnrfkkx_CHXXqPyu3TAukNil68zTwYKC/view?usp=sharing',
+      urlLabel: 'Lihat Infografis',
       description:
         'Pembuatan infografis mengenai dampak Program MBG terhadap usaha pemasok pangan berdasarkan hasil wawancara pemasok (Kelompok 3, Pradita University).',
     },

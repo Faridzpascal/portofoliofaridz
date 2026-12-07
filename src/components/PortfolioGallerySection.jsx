@@ -170,7 +170,7 @@ export default function PortfolioGallerySection({ data, altBackground = false })
                     className="gallery-card__link"
                     onMouseDown={(e) => e.stopPropagation()}
                   >
-                    <span>Kunjungi Website</span>
+                    <span>{item.urlLabel || 'Kunjungi Website'}</span>
                     <ExternalLink size={14} />
                   </a>
                 )}
