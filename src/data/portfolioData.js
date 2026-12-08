@@ -231,6 +231,16 @@ export const NON_ACADEMIC_PORTFOLIO = {
         'Meraih Juara 2 Kumite -60 kg Senior Mahasiswa Putra pada Kejuaraan Karate Nasional Piala Rektor UDINUS II di Semarang (22–23 Mei 2026).',
     },
     {
+      id: 'kue-nusantara-web',
+      title: 'Kue Nusantara — Website Jajanan Pasar',
+      category: 'Web E-Commerce • Usaha Kuliner',
+      image: '/images/nonacademic-kue-nusantara.jpg',
+      imageFit: 'contain',
+      url: 'https://kue-nusantara.vercel.app/',
+      description:
+        'Website penjualan kue tradisional dan jajanan pasar Nusantara (54 pilihan menu) yang dilengkapi fitur pencarian kue, filter harga, dan keranjang belanja untuk pembeli.',
+    },
+    {
       id: 'karate-coaching',
       title: 'Melatih Karate — Hayakaze Team',
       category: 'Kepelatihan & Kepemimpinan',
